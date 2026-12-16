@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Software Factory Discussions
+    url: https://github.com/gabe-certs/software-factory/discussions
+    about: Ask questions or discuss ideas with the community
